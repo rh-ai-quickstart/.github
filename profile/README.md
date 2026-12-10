@@ -15,7 +15,7 @@ _Stay a while and read..._
 
 <div align="center">
 
-##  WHAT AWAITS YOU HERE
+##  WHAT IS HERE
 
 </div>
 
@@ -24,8 +24,19 @@ _Stay a while and read..._
 <div align="center">
 
 🎯 **PORTABLE DEMOS** you can run  
-💼 **BUSINESS SOLUTIONS** not just tech showcases 
+💼 **BUSINESS SOLUTIONS** that solve problems 
 🚀 **LAUNCH-READY** for Red Hat AI environments  
+
+</div>
+
+---
+
+<div align="center">
+
+## MEET YOUR GUIDES
+
+**Karl Eklund** ([@keklundrh](https://github.com/keklundrh)) — Strategic Lead  
+**Sara Banderby** ([@sarabanderby](https://github.com/sarabanderby)) — Technical Lead
 
 </div>
 
