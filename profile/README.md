@@ -1,6 +1,6 @@
 <div align="center">
 
-# Welcome! 👋
+# Welcome!
 
 ### You've discovered the **AI QUICKSTART REPO**
 
@@ -24,9 +24,8 @@ _Stay a while and read..._
 <div align="center">
 
 🎯 **PORTABLE DEMOS** you can run  
-💼 **REAL BUSINESS SOLUTIONS** not just tech showcases 
+💼 **BUSINESS SOLUTIONS** not just tech showcases 
 🚀 **LAUNCH-READY** for Red Hat AI environments  
-🌟 **PROOF** that open source AI delivers value
 
 </div>
 
